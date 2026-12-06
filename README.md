@@ -1039,6 +1039,7 @@ These models apply Instruction Fine-Tuning techniques to enhance the capacities 
 
 ### 3.3 Code Agents
 
+- [github-advisories-ghsa-security-mcp](https://github.com/theluckystrike/github-advisories-ghsa-security-mcp) - Zero-key MCP server for querying GitHub Security Advisories during code agent reviews.
 1. **Self-collaboration**: "Self-collaboration Code Generation via ChatGPT" [2023-04] [[paper](https://arxiv.org/abs/2304.07590)]
 
 2. **ChatDev**: "Communicative Agents for Software Development" [2023-07] [[paper](https://arxiv.org/abs/2307.07924)] [[repo](https://github.com/OpenBMB/ChatDev)]
