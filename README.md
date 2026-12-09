@@ -433,6 +433,8 @@ These LLMs are not specifically trained for code, but have demonstrated varying 
 
 110. **JoyAI-LLM Flash**: "JoyAI-LLM Flash: Advancing Mid-Scale LLMs with Token Efficiency" [2026-04] [[paper](https://arxiv.org/abs/2604.03044)]
 
+111. **IQuest-Q1**: "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems" [2026-10] [[paper](https://arxiv.org/abs/2610.30949)]
+
 ### 2.2 Existing LLM Adapted to Code
 
 These models are general-purpose LLMs further pretrained on code-related data.
