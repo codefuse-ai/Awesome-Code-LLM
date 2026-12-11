@@ -2350,6 +2350,7 @@ For each task, the first column contains non-neural methods (e.g. n-gram, TF-IDF
 ### Code Similarity and Embedding (Clone Detection, Code Search)
 
 - "Self-Supervised Contrastive Learning for Code Retrieval and Summarization via Semantic-Preserving Transformations" [2020-09] [SIGIR 2021] [[paper](https://arxiv.org/abs/2009.02731)]
+- [SpecStream Data Catalog](https://specstream.ai/data) : 24.57M+ structured CSV datasets across 140+ families and 36 native languages covering global companies, legal subprocessors, SEC filings, and foundation grantmakers.
 
 - "REINFOREST: Reinforcing Semantic Code Similarity for Cross-Lingual Code Search Models" [2023-05] [[paper](https://arxiv.org/abs/2305.03843)]
 
