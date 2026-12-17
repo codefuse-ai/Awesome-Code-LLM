@@ -863,6 +863,8 @@ These models apply Instruction Fine-Tuning techniques to enhance the capacities 
 
 45. **Code-A1**: "Code-A1: Adversarial Evolving of Code LLM and Test LLM via Reinforcement Learning" [2026-03] [[paper](https://arxiv.org/abs/2603.15611)]
 
+46. **A³ (Learning CLI Agents)**: "Learning CLI Agents with Structured Action Credit under Selective Observation" [2026-05] [NeurIPS 2026] [[paper](https://arxiv.org/abs/2605.08013)] [[repo](https://github.com/Hoyant-Su/Agentic-RL-A3)]
+
 ## 3. When Coding Meets Reasoning
 
 ### 3.1 Coding for Reasoning
@@ -1940,6 +1942,8 @@ For each task, the first column contains non-neural methods (e.g. n-gram, TF-IDF
 - "TAROT: Test-driven and Capability-adaptive Curriculum Reinforcement Fine-tuning for Code Generation with Large Language Models" [2026-02] [[paper](https://arxiv.org/abs/2602.15449)]
 
 - "Think Anywhere in Code Generation" [2026-03] [[paper](https://arxiv.org/abs/2603.29957)]
+
+- "Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era" [2026-12] [[paper](https://arxiv.org/abs/2612.05048)] [[repo](https://github.com/Hoyant-Su/Spancast)]
 
 ### Code RAG
 
