@@ -4883,6 +4883,8 @@ For each task, the first column contains non-neural methods (e.g. n-gram, TF-IDF
 
 - "**CoCo-Bench**: A Comprehensive Code Benchmark For Multi-task Large Language Model Evaluation" [2025-04] [[paper](https://arxiv.org/abs/2504.20673)]
 
+- **StructEval**: "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs" [2025-05] [TMLR 2026] [[paper](https://arxiv.org/abs/2505.20139)] [[code](https://github.com/TIGER-AI-Lab/StructEval)]
+
 - **SELU**: "Evaluating Large Language Models on Non-Code Software Engineering Tasks" [2025-06] [[paper](https://arxiv.org/abs/2506.10833)]
 
 - **MERA Code**: "MERA Code: A Unified Framework for Evaluating Code Generation Across Tasks" [2025-07] [[paper](https://arxiv.org/abs/2507.12284)] [[data](https://github.com/MERA-Evaluation/MERA_CODE)]
