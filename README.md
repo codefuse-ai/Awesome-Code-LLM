@@ -1283,6 +1283,8 @@ These models apply Instruction Fine-Tuning techniques to enhance the capacities 
 
 122. **SWE Atlas**: "SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution" [2026-05] [[paper](https://arxiv.org/abs/2605.08366)]
 
+123. **LOOM**: "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier" [2026-12] [[paper](https://arxiv.org/abs/2612.48987)] [[code](https://github.com/newmoon-ai/loom)] [[env](https://github.com/newmoon-ai/repo2env)]
+
 ### 3.4 Interactive Coding
 
 - "Interactive Program Synthesis" [2017-03] [[paper](https://arxiv.org/abs/1703.03539)]
@@ -5372,6 +5374,7 @@ $^\diamond$ Machine/human prompts
 | 2026-02 | arXiv               | FeatureBench       | 200                    | Python                          | "FeatureBench: Benchmarking Agentic Coding for Complex Feature Development" [[paper](https://arxiv.org/abs/2602.10975)] [[data](https://github.com/LiberCoders/FeatureBench)]                                                                  |
 | 2026-03 | arXiv               | BeyondSWE          | 500                    | Python                          | "BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?" [[paper](https://arxiv.org/abs/2603.03194)] [[data](https://github.com/AweAI-Team/BeyondSWE)]                                                                       |
 | 2026-03 | arXiv               | FormulaCode        | 957                    | Python                          | "Evaluating Agentic Optimization on Large Codebases" [[paper](https://arxiv.org/abs/2603.16011)] [[data](https://github.com/formula-code/fc-eval)]                                                                                             |
+| 2026-12 | arXiv               | LOOM / LoomBench   | 1,620 (10 types)       | 9+ Languages                    | "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier" [[paper](https://arxiv.org/abs/2612.48987)] [[data](https://huggingface.co/datasets/newmoon-ai/loom)]                               |
 
 \*Line Completion/API Invocation Completion/Function Completion
 
